@@ -700,6 +700,7 @@ markers:
       ', id: KR5g0035_krp_001-bkkkrnewl144}
   - {type: line-break, offset: 1960, content: '', id: KR5g0035_HFL_001-007b02}
   - {type: punctuation, offset: 1961, content: (, id: KR5g0035_krp_001-bkkpn2}
+  - {type: voice, offset: 1961, length: 6, name: note, id: n1}
   - {type: punctuation, offset: 1964, content: /, id: KR5g0035_krp_001-bkkpn3}
   - {type: punctuation, offset: 1967, content: ), id: KR5g0035_krp_001-bkkpn4}
   - {type: 'kr:newline', offset: 1980, content: '
@@ -766,6 +767,7 @@ markers:
       ', id: KR5g0035_krp_001-bkkkrnewl158}
   - {type: line-break, offset: 2184, content: '', id: KR5g0035_HFL_001-008a05}
   - {type: punctuation, offset: 2196, content: (, id: KR5g0035_krp_001-bkkpn5}
+  - {type: voice, offset: 2196, length: 7, name: note, id: n2}
   - {type: punctuation, offset: 2200, content: /, id: KR5g0035_krp_001-bkkpn6}
   - {type: substitution, offset: 2200, original: 歩, replacement: 步, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20787}}
   - {type: substitution, offset: 2201, original: 虚, replacement: 虛, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20813}}
@@ -1906,4 +1908,4 @@ markers:
 
       ', id: KR5g0035_krp_001-bkkkrnewl395}
   back: []
-hash: sha256:1e512962a53039e16d545d5356134561a17639e4f828a1eb8f78c440a294201c
+hash: sha256:f0560b437694787ff094dffaafece61252a1cdcefcf6c2233a89094cd5153be2

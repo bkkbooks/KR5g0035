@@ -26,9 +26,11 @@ markers:
       ', id: KR5g0035_ZTDZ_006-bkkkrnewl4}
   - {type: line-break, offset: 28, content: '', id: KR5g0035_SJB_006-320036b05}
   - {type: punctuation, offset: 28, content: (, id: KR5g0035_ZTDZ_006-bkkpn1}
+  - {type: voice, offset: 28, length: 11, name: note, id: n1}
   - {type: punctuation, offset: 34, content: /, id: KR5g0035_ZTDZ_006-bkkpn2}
   - {type: punctuation, offset: 39, content: ), id: KR5g0035_ZTDZ_006-bkkpn3}
   - {type: punctuation, offset: 48, content: (, id: KR5g0035_ZTDZ_006-bkkpn4}
+  - {type: voice, offset: 48, length: 4, name: note, id: n2}
   - {type: punctuation, offset: 50, content: /, id: KR5g0035_ZTDZ_006-bkkpn5}
   - {type: punctuation, offset: 52, content: ), id: KR5g0035_ZTDZ_006-bkkpn6}
   - {type: 'kr:newline', offset: 52, content: '
@@ -52,6 +54,7 @@ markers:
       ', id: KR5g0035_ZTDZ_006-bkkkrnewl9}
   - {type: line-break, offset: 120, content: '', id: KR5g0035_SJB_006-320036b10}
   - {type: punctuation, offset: 130, content: (, id: KR5g0035_ZTDZ_006-bkkpn7}
+  - {type: voice, offset: 130, length: 24, name: note, id: n3}
   - {type: punctuation, offset: 137, content: /, id: KR5g0035_ZTDZ_006-bkkpn8}
   - {type: punctuation, offset: 144, content: ), id: KR5g0035_ZTDZ_006-bkkpn9}
   - {type: paragraph-break, offset: 144, content: '
@@ -91,6 +94,7 @@ markers:
       ', id: KR5g0035_ZTDZ_006-bkkkrnewl16}
   - {type: line-break, offset: 268, content: '', id: KR5g0035_SJB_006-320036b18}
   - {type: punctuation, offset: 274, content: (, id: KR5g0035_ZTDZ_006-bkkpn13}
+  - {type: voice, offset: 274, length: 6, name: note, id: n4}
   - {type: punctuation, offset: 277, content: /, id: KR5g0035_ZTDZ_006-bkkpn14}
   - {type: punctuation, offset: 280, content: ), id: KR5g0035_ZTDZ_006-bkkpn15}
   - {type: 'kr:newline', offset: 288, content: '
@@ -98,6 +102,7 @@ markers:
       ', id: KR5g0035_ZTDZ_006-bkkkrnewl17}
   - {type: line-break, offset: 288, content: '', id: KR5g0035_SJB_006-320036b19}
   - {type: punctuation, offset: 288, content: (, id: KR5g0035_ZTDZ_006-bkkpn16}
+  - {type: voice, offset: 288, length: 12, name: note, id: n5}
   - {type: punctuation, offset: 294, content: /, id: KR5g0035_ZTDZ_006-bkkpn17}
   - {type: punctuation, offset: 300, content: ), id: KR5g0035_ZTDZ_006-bkkpn18}
   - {type: 'kr:newline', offset: 311, content: '
@@ -133,6 +138,7 @@ markers:
       ', id: KR5g0035_ZTDZ_006-bkkkrnewl25}
   - {type: line-break, offset: 413, content: '', id: KR5g0035_SJB_006-320036c06}
   - {type: punctuation, offset: 417, content: (, id: KR5g0035_ZTDZ_006-bkkpn19}
+  - {type: voice, offset: 417, length: 10, name: note, id: n6}
   - {type: punctuation, offset: 422, content: /, id: KR5g0035_ZTDZ_006-bkkpn20}
   - {type: punctuation, offset: 427, content: ), id: KR5g0035_ZTDZ_006-bkkpn21}
   - {type: 'kr:newline', offset: 435, content: '
@@ -140,6 +146,7 @@ markers:
       ', id: KR5g0035_ZTDZ_006-bkkkrnewl26}
   - {type: line-break, offset: 435, content: '', id: KR5g0035_SJB_006-320036c07}
   - {type: punctuation, offset: 435, content: (, id: KR5g0035_ZTDZ_006-bkkpn22}
+  - {type: voice, offset: 435, length: 71, name: note, id: n7}
   - {type: punctuation, offset: 452, content: /, id: KR5g0035_ZTDZ_006-bkkpn23}
   - {type: punctuation, offset: 469, content: ), id: KR5g0035_ZTDZ_006-bkkpn24}
   - {type: 'kr:newline', offset: 469, content: '
@@ -162,6 +169,7 @@ markers:
       ', id: KR5g0035_ZTDZ_006-bkkkrnewl29}
   - {type: line-break, offset: 521, content: '', id: KR5g0035_SJB_006-320036c10}
   - {type: punctuation, offset: 532, content: (, id: KR5g0035_ZTDZ_006-bkkpn31}
+  - {type: voice, offset: 532, length: 10, name: note, id: n8}
   - {type: punctuation, offset: 537, content: /, id: KR5g0035_ZTDZ_006-bkkpn32}
   - {type: punctuation, offset: 542, content: ), id: KR5g0035_ZTDZ_006-bkkpn33}
   - {type: paragraph-break, offset: 543, content: '
@@ -347,4 +355,4 @@ markers:
 
       ', id: KR5g0035_ZTDZ_006-bkkp5}
   back: []
-hash: sha256:bbca49e5d0c70f897d873eb925045bedcae273b56703a985b0f3ca708f4aa30c
+hash: sha256:1eca566e7e5a8f9db94a50d6bda379916ccfe757cf8c88364fa29c25e22f305d
